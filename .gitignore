@@ -1,0 +1,26 @@
+# Binaries
+/api
+*.exe
+*.test
+*.out
+
+# Go
+vendor/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Docker
+postgres_data/
+
+# Cursor agent artifacts (optional local state)
+.cursor/
+.specify/
+specs/
